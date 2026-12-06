@@ -1,0 +1,292 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Dónde dormir en Corçà</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Mrs+Saint+Delafield&display=swap">
+<style>
+/* Layout: estilo del Save the date (Figma · Casamiento Marce & Jo › Favoritas): papel crema, guion rojo a mano,
+   fecha en serif condensada, textos en Helvetica en mayúsculas. Un solo tema claro, a propósito: es papel. */
+:root{
+  color-scheme:light;
+  --paper:#FCF7E8; --card:#FFFDF6; --ink:#373330; --muted:#77706A; --line:#E9E0C8;
+  --red:#C8160F; --red-soft:#F7E3D9; --tint:#F5EEDA;
+  --script:"Mrs Saint Delafield", "Snell Roundhand", cursive;
+  --serif:"Instrument Serif", Georgia, "Times New Roman", serif;
+  --body:"Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font-family:var(--body);font-weight:300;font-size:16px;line-height:1.55}
+.wrap{max-width:960px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+a{color:var(--red);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+b,strong,h3,h4{font-weight:500}
+.caps{text-transform:uppercase;letter-spacing:.04em}
+
+header{padding-block:48px 8px;text-align:center}
+.script{font-family:var(--script);color:var(--red);font-weight:400;font-size:clamp(64px,13vw,120px);line-height:1;margin:0;transform:rotate(-2deg)}
+.big-date{font-family:var(--serif);color:var(--red);font-size:clamp(40px,7vw,60px);letter-spacing:-.02em;line-height:1;margin:18px 0 18px}
+.lede{max-width:46ch;margin:0 auto;font-size:15px;line-height:1.5;text-transform:uppercase;letter-spacing:.02em}
+.names{margin:18px 0 0;font-weight:500;letter-spacing:.06em;text-transform:uppercase;font-size:15px}
+
+.dates{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin:40px auto 0;max-width:640px;border-block:1px solid var(--line)}
+.day{padding:14px 8px;text-align:center}
+.day + .day{border-left:1px solid var(--line)}
+.day b{display:block;font-family:var(--serif);font-weight:400;font-size:40px;line-height:1;color:var(--ink)}
+.day span{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-top:4px}
+.day span.hol{margin-top:2px;font-size:11px;text-transform:none;letter-spacing:.02em}
+.day.big b{color:var(--red)}
+.day.big span{color:var(--red);font-weight:500}
+
+.notice{margin:52px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.note{position:relative;background:var(--card);padding:30px 24px 22px;min-width:0;box-shadow:0 1px 0 var(--line),0 8px 24px -16px rgba(55,51,48,.35)}
+.note::before{content:"";position:absolute;top:-16px;left:50%;width:150px;height:46px;transform:translateX(-50%) rotate(-2deg);background:url(cinta.png) center/contain no-repeat;opacity:.95}
+.note.info::before{transform:translateX(-50%) rotate(2.5deg)}
+.note h3{margin:0 0 6px;font-family:var(--serif);font-weight:400;font-size:28px;line-height:1.1;color:var(--red)}
+.note p{margin:0;font-size:15px}
+
+h2{font-family:var(--serif);font-weight:400;font-size:clamp(36px,5.5vw,50px);line-height:1.05;letter-spacing:-.02em;margin:72px 0 8px;text-align:center;text-wrap:balance}
+h2 .s{font-family:var(--script);color:var(--red);font-size:1.25em;letter-spacing:0;display:block;line-height:.9;margin-bottom:4px}
+.h2-note{display:block;font-size:.55em;letter-spacing:0;margin-top:4px}
+.sub{color:var(--ink);margin:0 auto 18px;max-width:62ch;text-align:center;font-size:15px}
+
+.legend{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 20px;font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);margin:0 0 22px}
+.legend b{color:var(--red);font-variant-numeric:tabular-nums}
+
+.filters{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:0 0 32px}
+.chip{font:inherit;font-size:13px;font-weight:400;text-transform:uppercase;letter-spacing:.04em;border:1px solid var(--ink);background:transparent;color:var(--ink);border-radius:999px;padding:7px 14px;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--red);color:var(--paper);border-color:var(--red)}
+
+.zone{margin:0 0 44px}
+.zone-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--ink);padding-bottom:8px;margin-bottom:14px}
+.zone-head h3{font-family:var(--serif);font-weight:400;font-size:32px;line-height:1.1;margin:0}
+.drive{font-size:13px;color:var(--red);font-weight:500;text-transform:uppercase;letter-spacing:.05em;white-space:nowrap}
+.zone-intro{margin:0 0 16px;color:var(--ink);font-size:15px;max-width:64ch}
+
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.place{background:var(--card);border:1px solid var(--line);padding:18px 20px;display:flex;flex-direction:column;gap:7px;min-width:0}
+.place-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.place h4{margin:0;font-family:var(--serif);font-weight:400;font-size:24px;line-height:1.1}
+.where{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;margin-top:3px}
+.price{font-variant-numeric:tabular-nums;font-weight:500;color:var(--red);white-space:nowrap;font-size:15px}
+.place p{margin:0;font-size:15px}
+.badges{display:flex;flex-wrap:wrap;gap:6px}
+.av{font-size:12px;font-weight:500;text-transform:uppercase;letter-spacing:.05em;padding:4px 9px;border:1px solid currentColor}
+.av.ok{color:#2F6B2F}
+.av.ask{color:var(--muted)}
+.price small{font-weight:300;font-size:12px;color:var(--muted)}
+.mins{font-size:12px;font-weight:500;text-transform:uppercase;letter-spacing:.05em;color:var(--red);background:var(--red-soft);padding:4px 9px;font-variant-numeric:tabular-nums}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:2px}
+.tag{font-size:11px;font-weight:400;text-transform:uppercase;letter-spacing:.05em;border:1px solid var(--line);border-radius:999px;padding:3px 9px;color:var(--ink);background:var(--tint)}
+.tag.adults,.tag.group{background:var(--tint)}
+.links{margin-top:auto;padding-top:8px;display:flex;gap:16px;font-size:13px;font-weight:500;text-transform:uppercase;letter-spacing:.04em}
+
+.howto{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:20px}
+.howto div{border-top:1px solid var(--ink);padding-top:12px;min-width:0}
+.howto h3{margin:0 0 6px;font-family:var(--serif);font-weight:400;font-size:26px;color:var(--red)}
+.howto p{margin:0;font-size:15px}
+
+.mapbox{margin:20px auto 0;max-width:760px;background:var(--card);padding:18px;box-shadow:0 1px 0 var(--line),0 8px 24px -16px rgba(55,51,48,.35)}
+.map{display:block;width:100%;height:auto}
+.map .sea{fill:var(--tint)}
+.map .coast{fill:none;stroke:var(--ink);stroke-width:1.6;stroke-linejoin:round}
+.map .waves path{fill:none;stroke:#E2D6B8;stroke-width:1.6;stroke-linecap:round}
+.map .route{fill:none;stroke:var(--red);stroke-width:3;stroke-dasharray:2 9;stroke-linecap:round}
+.map .leg{stroke:var(--red);stroke-width:1.6;stroke-dasharray:1 6;stroke-linecap:round}
+.map .ring{fill:none;stroke:var(--red);stroke-width:1.2;stroke-dasharray:4 5;opacity:1}
+.map .dot{fill:var(--ink)}
+.map .castle{fill:var(--red)}.map .castle-in{fill:var(--paper)}
+.map .plane,.map .arrow{stroke:var(--ink);stroke-width:2;stroke-linecap:round}
+.map text{fill:var(--ink)}
+.map .nm{font-family:var(--serif);font-size:23px}
+.map .cast{font-family:var(--serif);font-size:30px;fill:var(--red)}
+.map .big{font-family:var(--serif);font-size:38px;fill:var(--red)}
+.map .mn,.map .sm,.map .cb,.map .north{font-family:var(--body);font-size:14px;font-weight:500;text-transform:uppercase;letter-spacing:.06em}
+.map .mn{fill:var(--red)}
+.map .sm,.map .cb{fill:var(--muted);font-weight:400}
+.map .sea-name{font-family:var(--script);font-size:42px;fill:var(--red)}
+.map .sea-l{paint-order:stroke;stroke:var(--tint);stroke-width:5px;stroke-linejoin:round}
+.mapbox figcaption{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);text-align:center;margin-top:10px}
+@media (max-width:720px){.mapbox{padding:8px}}
+
+footer{margin:64px 0 0;padding-block:28px 56px;border-top:1px solid var(--line);text-align:center;font-size:14px}
+footer .script{font-size:56px;transform:none;margin-bottom:6px}
+
+@media (max-width:720px){
+  .grid,.notice,.howto{grid-template-columns:1fr}
+  .notice{gap:36px}
+  .dates{grid-template-columns:repeat(2,1fr)}
+  .day:nth-child(3){border-left:0}
+  .day:nth-child(n+3){border-top:1px solid var(--line)}
+}
+@media (prefers-reduced-motion:no-preference){.place{transition:border-color .15s}.place:hover{border-color:var(--red)}}
+</style>
+
+<div class="wrap">
+<header>
+  <p class="script" aria-label="Dónde dormir">dónde dormir</p>
+  <div class="big-date">25 junio 2027</div>
+  <p class="lede">Nos casamos en Castell de Caramany, Baix Empordà. Acá les dejamos opciones para quedarse del jueves 24 al domingo 27, ordenadas por los minutos en auto hasta el castillo.</p>
+  <p class="names">Josefina &amp; Marcelo</p>
+  <div class="dates" aria-label="Fechas">
+    <div class="day"><b>24</b><span>jue · pre-boda</span><span class="hol">feriado Sant Joan</span></div>
+    <div class="day big"><b>25</b><span>vie · la boda</span></div>
+    <div class="day"><b>26</b><span>sáb · post-boda</span></div>
+    <div class="day"><b>27</b><span>dom · vuelta</span></div>
+  </div>
+</header>
+<h2><span class="s">dónde queda</span>Castell de Caramany <span class="h2-note">(ceremonia + fiesta)</span></h2>
+<p class="sub">Para los que vienen de lejos: el Castell de Caramany está en el Empordà, al norte de Barcelona y a 20 minutos de la playa.</p>
+<figure class="mapbox">
+<svg class="map" viewBox="0 0 720 600" role="img" aria-labelledby="map-t map-d">
+<title id="map-t">Mapa ilustrativo: de Barcelona al castillo y del castillo a la playa</title>
+<desc id="map-d">Desde Plaça Catalunya, en Barcelona, hay 1 h 40 en auto hasta el Castell de Caramany, en Corçà. Desde el castillo, Pals queda a 20 minutos y Begur y Calella de Palafrugell a 30. El aeropuerto de Girona está a 45 minutos y Girona a 33.</desc>
+<path class="sea" d="M60,600 C77,583 132,525 160,500 C188,475 207,466 230,448 C253,430 273,413 300,395 C327,377 363,354 390,340 C417,326 440,319 460,312 C480,305 496,301 510,296 C524,291 536,287 545,280 C554,273 560,262 565,252 C570,242 574,232 578,222 C582,212 584,202 588,192 C592,182 599,174 600,165 C601,156 595,149 592,138 C589,127 583,112 582,100 C581,88 584,79 588,68 C592,57 599,45 604,34 C609,23 616,6 618,0 L720,0 L720,600 Z"/>
+<g class="waves"><path d="M612,420 q10,-8 20,0 t20,0"/><path d="M560,500 q10,-8 20,0 t20,0"/><path d="M650,300 q10,-8 20,0 t20,0"/><path d="M460,560 q10,-8 20,0 t20,0"/></g>
+<path class="coast" d="M60,600 C77,583 132,525 160,500 C188,475 207,466 230,448 C253,430 273,413 300,395 C327,377 363,354 390,340 C417,326 440,319 460,312 C480,305 496,301 510,296 C524,291 536,287 545,280 C554,273 560,262 565,252 C570,242 574,232 578,222 C582,212 584,202 588,192 C592,182 599,174 600,165 C601,156 595,149 592,138 C589,127 583,112 582,100 C581,88 584,79 588,68 C592,57 599,45 604,34 C609,23 616,6 618,0"/>
+<text class="sea-name" x="455" y="520" transform="rotate(-18 455 520)">mar Mediterráneo</text>
+<text class="cb" x="350" y="418" transform="rotate(-30 350 418)">COSTA BRAVA</text>
+<text class="north" x="682" y="40">N</text><path class="arrow" d="M686,52 L686,78"/>
+<text class="sm" x="28" y="40">↑ hacia Francia</text>
+<path class="route" d="M160,500 C230,400 300,230 388,160"/>
+<text class="big" x="206" y="378" text-anchor="end">1 h 40</text>
+<text class="sm" x="206" y="402" text-anchor="end">126 km por la AP-7</text>
+<circle class="dot" cx="205" cy="175" r="5"/><text class="nm" x="193" y="170" text-anchor="end">Girona</text><text class="mn" x="193" y="190" text-anchor="end">33 min</text>
+<path class="plane" d="M230,244 l0,12 M224,250 l12,0"/><text class="nm" x="216" y="252" text-anchor="end">Aeropuerto</text><text class="nm" x="216" y="274" text-anchor="end">de Girona</text><text class="mn" x="216" y="294" text-anchor="end">45 min</text>
+<circle class="dot" cx="160" cy="500" r="7"/><text class="nm" x="146" y="474" text-anchor="end">Barcelona</text><text class="mn" x="146" y="494" text-anchor="end">Plaça Catalunya</text>
+<line class="leg" x1="400" y1="150" x2="582" y2="100"/><circle class="dot" cx="582" cy="100" r="6"/><text class="nm sea-l" x="596" y="102">Pals</text><text class="mn sea-l" x="596" y="122">20 min</text>
+<line class="leg" x1="400" y1="150" x2="600" y2="165"/><circle class="dot" cx="600" cy="165" r="6"/><text class="nm sea-l" x="614" y="167">Begur</text><text class="mn sea-l" x="614" y="187">30 min</text>
+<line class="leg" x1="400" y1="150" x2="578" y2="222"/><circle class="dot" cx="578" cy="222" r="6"/><text class="nm sea-l" x="592" y="224">Calella de</text><text class="nm sea-l" x="592" y="248">Palafrugell</text><text class="mn sea-l" x="592" y="268">30 min</text>
+
+<circle class="ring" cx="400" cy="150" r="58"/>
+<text class="nm" x="400" y="236" text-anchor="middle">Corçà</text>
+<circle class="castle" cx="400" cy="150" r="11"/><circle class="castle-in" cx="400" cy="150" r="4"/>
+<text class="cast" x="400" y="62" text-anchor="middle">Castell de Caramany</text>
+<text class="mn" x="400" y="84" text-anchor="middle">ceremonia + fiesta</text>
+</svg>
+<figcaption>Mapa ilustrativo, no está a escala. Minutos en auto sin tráfico.</figcaption>
+</figure>
+
+
+<section class="notice">
+  <div class="note warn">
+    <h3>Reserven cuanto antes</h3>
+    <p>El 24 de junio es Sant Joan, festivo en Cataluña, y es el arranque del verano en la Costa Brava. Los hoteles chicos de la zona tienen pocas habitaciones y se llenan. Les recomendamos reservar ya, con cancelación gratis.</p>
+  </div>
+  <div class="note info">
+    <h3>Van a necesitar auto</h3>
+    <p>Los pueblos están cerca, pero casi no hay transporte público y de noche cuesta conseguir taxi. Si alguno se queda sin auto, avísennos y lo organizamos.</p>
+  </div>
+</section>
+
+<h2><span class="s">las opciones</span>por distancia al castillo</h2>
+<p class="sub">Cada ficha indica los minutos en auto hasta el Castell de Caramany (calculados por ruta, sin tráfico). Solo dejamos los que todavía tenían lugar para esas fechas, o los que hay que consultar directo.</p>
+<div class="legend"><span>Precio por noche para 2 personas, del 24 al 27 de junio de 2027, según Booking y Airbnb el 29 de noviembre de 2026</span></div>
+
+<div class="filters" role="group" aria-label="Filtrar por zona">
+  <button class="chip" id="f-all" data-f="all" aria-pressed="true">Todo</button>
+  <button class="chip" id="f-corca" data-f="corca" aria-pressed="false">A 5 min o menos</button>
+  <button class="chip" id="f-cerca" data-f="cerca" aria-pressed="false">A 10 min o menos</button>
+  <button class="chip" id="f-casa" data-f="casa" aria-pressed="false">Casas (Airbnb)</button>
+  <button class="chip" id="f-playa" data-f="playa" aria-pressed="false">Cerca de la playa</button>
+  <button class="chip" id="f-grupo" data-f="grupo" aria-pressed="false">Grupos y familias</button>
+  <button class="chip" id="f-eco" data-f="eco" aria-pressed="false">Más económico</button>
+</div>
+
+<div id="list"></div>
+
+<h2><span class="s">para que sea</span>más fácil</h2>
+<div class="howto">
+  <div><h3>Llegar</h3><p>Del aeropuerto de Girona al castillo hay ≈45 min; desde Barcelona, ≈1 h 40 por la AP-7 y ≈1 h 50 desde el aeropuerto del Prat. Les conviene alquilar un auto ni bien lleguen.</p></div>
+  <div><h3>Dónde parar</h3><p>Para volver de la fiesta en pocos minutos: Corçà, Monells o La Bisbal (1–10 min). Para aprovechar la playa el sábado: Palafrugell (≈20 min) o Begur y Calella (≈30 min).</p></div>
+  <div><h3>Si vienen en grupo</h3><p>Los que tienen más habitaciones son el Parador de Aiguablava y el Hotel Castell d'Empordà; para familias, los departamentos de Arrels d'Empordà, las casas de Airbnb para 6 a 8 personas, o Mas Madrenas, una masía entera para 14. Con grupos grandes, mejor reservar todo junto y temprano.</p></div>
+</div>
+
+<footer>
+  <p class="script">nos vemos</p><span>Cualquier duda, escríbannos. Los precios y la disponibilidad cambian: confírmenlos siempre en la web antes de reservar.</span>
+</footer>
+</div>
+
+<script>
+const BK = s => "https://www.booking.com/hotel/es/"+s+".es.html?checkin=2027-06-24&checkout=2027-06-27&group_adults=2";
+const AB = id => "https://www.airbnb.es/rooms/"+id+"?check_in=2027-06-24&check_out=2027-06-27&adults=2";
+const zones = [
+  {id:"corca", title:"Junto al castillo", drive:"1–5 min",
+   intro:"Lo más cómodo: ir y volver de la boda casi sin manejar. Hay muy pocas habitaciones, así que conviene apurarse.",
+   places:[
+    {n:"Casa Merceditas", m:"1 min", w:"Corçà, plaza del Firal · 300 m", av:"ok", p:"≈102 €", d:"Hotel boutique en el centro del pueblo, con jardín y bar. Muy buenas opiniones (9,4). Se puede ir caminando a la boda.", t:["Boutique","A pie"], f:["corca","cerca","eco"], link:BK("casa-merceditas")},
+    {n:"Casa Matilda B&amp;B", m:"1 min", w:"Corçà, Carrer Major · a pie", av:"ask", p:"Consultar", d:"Bed and breakfast en una casa de campo en el centro del pueblo, con desayuno y estacionamiento. Muy buenas opiniones (≈9,5). Hoy no toma reservas por Booking: hay que llamar al +34 972 630 361 (también figura como El Recés de Corçà). Pregunten si admite chicos: algunos sitios lo marcan solo para adultos.", t:["B&amp;B","A pie"], f:["corca","cerca"], q:"Casa Matilda Bed and Breakfast Corçà"},
+    {n:"Design Living in the heart of Empordà", m:"1 min", w:"Corçà, Carrer Major · a pie", av:"ok", p:"≈504 €", d:"Casa entera de diseño en el centro del pueblo: 5 dormitorios, 4 baños y 400 m², con terraza, jardín, parrilla y cocina equipada. Para una familia o un grupo de amigos, y se puede ir caminando a la boda.", t:["Casa entera","5 dormitorios","A pie"], f:["corca","cerca","grupo"], link:BK("design-living-in-the-heart-of-emporda")},
+    {n:"Llimona Suites", m:"1 min", w:"Corçà, centro · 500 m", av:"ask", p:"Consultar", d:"Casa centenaria reformada como hotel rural de pocas suites. Ya no se reserva por Booking: hay que escribirles directo.", t:["Solo adultos","A pie"], f:["corca","cerca"], q:"Llimona Suites Corçà"},
+    {n:"Casa Olímpia", m:"4 min", w:"Monells", av:"ok", p:"≈144 €", d:"Casa de huéspedes en el centro de Monells, con jardín y salón compartido. Opiniones excelentes (9,5).", t:["Pueblo medieval"], f:["corca","cerca","eco"], link:BK("casa-monells")},
+    {n:"Hotel Boutique Monells Summum", m:"4 min", w:"Monells", av:"ok", p:"≈232 €", d:"Hotel boutique chico, con bar, en una casa del pueblo. La mejor nota de la zona (9,8).", t:["Boutique"], f:["corca","cerca"], link:BK("boutique-summum-monells")},
+    {n:"Hotel Arcs de Monells", m:"4 min", w:"Monells", av:"ok", p:"≈268 €", d:"Hotel con encanto en uno de los pueblos más bonitos de la zona, al pie de las Gavarres.", t:["Solo adultos","Pileta"], f:["corca","cerca"], link:BK("arcs-de-monells")},
+    {n:"Encís d'Empordà", m:"5 min", w:"Casavells", av:"ok", p:"≈217 €", d:"Masía del siglo XVI con torre, pileta y desayuno incluido, entre campos.", t:["Solo adultos","Pileta"], f:["corca","cerca"], link:BK("encis-d-39-emporda")},
+    {src:"Naturaki", n:"Mas Madrenas", m:"≈5 min", w:"Entre Corçà y La Bisbal · casa entera", av:"ok", p:"≈630 €", d:"Masía restaurada para hasta 14 personas: 6 dormitorios, 4 baños, pileta de agua salada, 2.100 m² de jardín y parrilla. Ideal para una familia grande o un grupo de amigos (≈45 € por persona y noche si van 14). Ojo: esos días pide mínimo 4 noches, del miércoles 23 al domingo 27 (2.520 € en total).", t:["Hasta 14","Pileta","Grupo"], f:["corca","cerca","grupo"], link:"https://www.naturaki.com/es/masmadrenas/?checkin=20270623&checkout=20270627&pa=14&pn=0&pd=0"}
+   ]},
+  {id:"cerca", title:"Cruïlles y La Bisbal", drive:"7–10 min",
+   intro:"Alrededor de La Bisbal, la capital de la comarca, con restaurantes y tiendas de cerámica.",
+   places:[
+    {n:"Casa del siglo XVII en Cruïlles", m:"8 min", w:"Cruïlles, al lado del castillo del pueblo", av:"ok", p:"≈309 €", d:"Casa entera de 2 dormitorios con terraza, en el centro de Cruïlles. Nota perfecta (10).", t:["Casa entera","2 dormitorios"], f:["cerca","grupo"], link:BK("xvii-lovely-house-in-emporda-costa-brava")},
+    {n:"Apartaments Rurals Ai Manyac", m:"10 min", w:"Sant Miquel de Cruïlles", av:"ok", p:"≈69 €", d:"Apartamentos rurales con jardín y terraza, algunos con cocina. Lo más barato a 10 minutos.", t:["Económico","Con cocina"], f:["cerca","eco"], link:BK("apartaments-ai-manyac")},
+    {n:"Empordà Rural House", m:"≈10 min", w:"Sant Pol, La Bisbal", av:"ok", p:"≈282 €", d:"Casa entera de 2 dormitorios con pileta privada y jardín.", t:["Casa entera","Pileta"], f:["cerca","grupo"], link:BK("emporda-rural-house")},
+    {n:"Hotel Castell d'Empordà", m:"10 min", w:"Sobre la colina de La Bisbal", av:"ask", p:"Consultar", d:"Castillo-hotel con dos piletas, vistas a todo el Empordà y 57 habitaciones. No está en Booking y también hace bodas: hay que preguntarles directo si tienen lugar ese fin de semana.", t:["Pileta","Más lugar"], f:["cerca","grupo"], q:"Hotel Castell d'Empordà La Bisbal"}
+   ]},
+  {id:"airbnb", title:"Casas en Airbnb", drive:"2–10 min",
+   intro:"Casas y departamentos con lugar en Airbnb para esas fechas, todos a 10 minutos o menos. Airbnb muestra la ubicación aproximada, así que los minutos son al pueblo. El precio es el total que cobra Airbnb para 2 personas, dividido por noche.",
+   places:[
+    {src:"airbnb", n:"Granero en Corçà", m:"≈2 min", w:"Corçà", av:"ok", p:"≈246 €", d:"Granero reformado en pleno campo, muy bien valorado (4,81 sobre 188 opiniones).", t:["Casa entera"], f:["corca","cerca","casa"], link:AB("2475496")},
+    {src:"airbnb", n:"Alojamiento rural con encanto", m:"≈2 min", w:"Corçà", av:"ok", p:"≈169 €", d:"Casa rural en Corçà con nota perfecta (5,0 sobre 12 opiniones).", t:["Casa entera"], f:["corca","cerca","casa","eco"], link:AB("1651256347473735491")},
+    {src:"airbnb", n:"Can Melis, «El Pajar»", m:"≈2 min", w:"Corçà", av:"ok", p:"≈574 €", d:"Casa rural para hasta 8 personas, ideal para una familia o un grupo de amigos.", t:["Hasta 8","Grupo"], f:["corca","cerca","casa","grupo"], link:AB("1346886412134831387")},
+    {src:"airbnb", n:"Taller reconvertido en Monells", m:"≈4 min", w:"Monells", av:"ok", p:"≈174 €", d:"Antiguo taller convertido en casa, con mucho encanto. Una de las mejor valoradas (4,94 sobre 217 opiniones).", t:["Casa entera"], f:["corca","cerca","casa"], link:AB("26241498")},
+    {src:"airbnb", n:"Loft en Casavells", m:"≈5 min", w:"Casavells", av:"ok", p:"≈142 €", d:"Loft en un pueblito a cinco minutos del castillo (4,75 sobre 53 opiniones).", t:["Loft"], f:["corca","cerca","casa","eco"], link:AB("5647024")},
+    {src:"airbnb", n:"Departamento en La Bisbal", m:"≈7 min", w:"La Bisbal d'Empordà", av:"ok", p:"≈170 €", d:"Departamento cómodo en el centro de La Bisbal, con nota perfecta (5,0 sobre 30 opiniones).", t:["Centro"], f:["cerca","casa","eco"], link:AB("915721866595532516")},
+    {src:"airbnb", n:"El Paller de Can Puig", m:"≈7 min", w:"La Pera", av:"ok", p:"≈222 €", d:"Pajar reformado para 4 a 6 personas (4,93 sobre 27 opiniones).", t:["Hasta 6","Grupo"], f:["cerca","casa","grupo"], link:AB("42879646")},
+    {src:"airbnb", n:"Casa Can Pau", m:"≈7 min", w:"La Pera", av:"ok", p:"≈285 €", d:"Casa con pileta y jacuzzi de uso exclusivo (4,86 sobre 145 opiniones).", t:["Pileta","Jacuzzi"], f:["cerca","casa"], link:AB("28935667")},
+    {src:"airbnb", n:"Casa junto al Castell d'Empordà", m:"≈10 min", w:"Castell d'Empordà, La Bisbal", av:"ok", p:"≈267 €", d:"Casa rural al lado del castillo-hotel, con vistas al Empordà (4,93 sobre 43 opiniones).", t:["Casa entera"], f:["cerca","casa"], link:AB("20663540")}
+   ]},
+  {id:"grandes", title:"Hoteles más grandes", drive:"11–20 min",
+   intro:"Para el que prefiera un hotel con más habitaciones, buenas opiniones y precio razonable, aunque quede un poco más lejos.",
+   places:[
+    {n:"Hotel la Plaça Madremanya", m:"11 min", w:"Madremanya", av:"ok", p:"≈172 €", d:"Hotel de 3 estrellas en la plaza de un pueblo medieval, con pileta, desayuno buffet y bicis. Excelentes opiniones (9,4).", t:["Pileta","Desayuno"], f:["grupo"], link:BK("la-plaassa-madremanya")},
+    {n:"Arrels d'Empordà", m:"20 min", w:"Palafrugell, centro", av:"ok", p:"≈139 €", d:"Aparthotel con pileta, a 300 m del centro de Palafrugell y cerca de Calella y Llafranc. Muy buenas opiniones (9,0 sobre más de 1.400).", t:["Departamentos","Pileta","Familias"], f:["playa","grupo","eco"], link:BK("arrels-d-emporda")}
+   ]},
+  {id:"playa", title:"Cerca del mar", drive:"28–31 min",
+   intro:"Hoteles en pueblos de mar con calas, sabiendo que la vuelta de la fiesta es de media hora.",
+   places:[
+    {n:"Hotel Sant Roc", m:"28 min", w:"Calella de Palafrugell", av:"ok", p:"≈239 €", d:"En una colina con vistas a la bahía, bajando a pie al pueblo.", t:["Vista al mar"], f:["playa"], link:BK("sant-roc")},
+    {n:"El Petit Convent", m:"28 min", w:"Begur", av:"ok", p:"≈265 €", d:"Hotel chico a 50 m del casco antiguo de Begur, a un paso de las calas.", t:["Centro de Begur"], f:["playa"], link:BK("el-petit-convent")},
+    {n:"Parador de Aiguablava", m:"31 min", w:"Begur, sobre el mar", av:"ok", p:"≈300 €", d:"Parador sobre el acantilado de Aiguablava, con pileta y vistas.", t:["Vista al mar","Más lugar"], f:["playa","grupo"], link:BK("parador-de-aiguablava")}
+   ]}
+];
+
+const maps = q => "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(q);
+const web  = q => "https://www.google.com/search?q=" + encodeURIComponent(q);
+
+function tagClass(t){ if(/adultos/i.test(t)) return "tag adults"; if(/grupo|familias|plazas|oferta/i.test(t)) return "tag group"; return "tag"; }
+
+function render(filter){
+  const out = [];
+  zones.forEach(z=>{
+    const ps = z.places.filter(p=> filter==="all" || p.f.includes(filter));
+    if(!ps.length) return;
+    out.push(`<section class="zone"><div class="zone-head"><h3>${z.title}</h3><span class="drive">${z.drive} del castillo</span></div>`+
+      (filter==="all" ? `<p class="zone-intro">${z.intro}</p>` : "")+
+      `<div class="grid">`+ ps.map(p=>{
+        const q = p.q || (p.n.replace(/&amp;/g,"&") + " " + p.w.split(",")[0]);
+        const main = p.link || web(q);
+        return `<article class="place"><div class="place-top"><div><h4>${p.n}</h4><div class="where">${p.w}</div></div><span class="price">${p.p}${/€/.test(p.p)?'<small> / noche</small>':''}</span></div>
+          <div class="badges"><span class="mins">${p.m} hasta el castillo</span>${p.av==="ok"?`<span class="av ok">Con lugar en ${p.src==="airbnb"?"Airbnb":(p.src||"Booking")}</span>`:p.av==="ask"?'<span class="av ask">Consultar al hotel</span>':''}</div>
+          <p>${p.d}</p><div class="tags">${p.t.map(t=>`<span class="${tagClass(t)}">${t}</span>`).join("")}</div>
+          <div class="links"><a href="${main}" target="_blank" rel="noopener">${p.av==="ask"?"Buscar el contacto":"Ver y reservar"}</a><a href="${maps(q)}" target="_blank" rel="noopener">Ver en el mapa</a></div></article>`;
+      }).join("") + `</div></section>`);
+  });
+  document.getElementById("list").innerHTML = out.join("");
+}
+document.querySelectorAll(".chip").forEach(b=>b.addEventListener("click",()=>{
+  document.querySelectorAll(".chip").forEach(c=>c.setAttribute("aria-pressed", c===b ? "true":"false"));
+  render(b.dataset.f);
+}));
+render("all");
+</script>
+
+</body></html>
